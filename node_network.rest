@@ -1,12 +1,20 @@
 
 node_network_carrier (gauge)
-   Value from `/sys/class/net/<iface>/carrier`. Indicates the current physical link state of the interface.
-   Possible values are: 0: physical link is down 1: physical link is up
+  Value from `/sys/class/net/<iface>/carrier`. Indicates the current physical link state of the interface.
+  Possible values are: 0: physical link is down 1: physical link is up
    
-   More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
+  More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
 
 node_network_carrier_changes_total (counter)
-   Value from `/sys/class/net/<iface>/carrier_changes_total`. 32-bit unsigned integer counting the 
-   number of times the link has seen a change from UP to DOWN and vice versa
+  Value from `/sys/class/net/<iface>/carrier_changes_total`. 32-bit unsigned integer counting the 
+  number of times the link has seen a change from UP to DOWN and vice versa
    
-   More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
+  More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
+
+node_network_device_id
+  Value from `/sys/class/net/<iface>/device_id`. Indicates the device unique identifier. Format 
+  is an hexadecimal value. This is used to disambiguate interfaces which might be stacked 
+  (e.g: VLAN interfaces) but still have the same MAC address as their parent device.
+
+  More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
+
