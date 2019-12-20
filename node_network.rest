@@ -1,8 +1,12 @@
 
-node_network_carrier
-   Value from `/sys/class/net/<iface>/carrier`
-   Indicates the current physical link state of the interface.
-		Possible values are:
-		0: physical link is down
-		1: physical link is up
+node_network_carrier (gauge)
+   Value from `/sys/class/net/<iface>/carrier`. Indicates the current physical link state of the interface.
+   Possible values are: 0: physical link is down 1: physical link is up
+   
+   More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
+
+node_network_carrier_changes_total (counter)
+   Value from `/sys/class/net/<iface>/carrier_changes_total`. 32-bit unsigned integer counting the 
+   number of times the link has seen a change from UP to DOWN and vice versa
+   
    More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
