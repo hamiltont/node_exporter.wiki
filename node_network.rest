@@ -1,4 +1,8 @@
 
-term (up to a line of text)
-   Definition of the term, which must be indented
-   and can even consist of multiple paragraphs
+node_network_carrier
+   Value from `/sys/class/net/<iface>/carrier`
+   Indicates the current physical link state of the interface.
+		Possible values are:
+		0: physical link is down
+		1: physical link is up
+   More: https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-class-net
